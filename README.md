@@ -6,9 +6,12 @@
 **在线试玩：<https://xindade.github.io/WebXR_Begain/>**
 
 - 头显：用 PICO / Quest 自带浏览器打开，点角色卡直接进入 VR（Pages 已提供 HTTPS）。
-- 桌面：Chrome / Edge 打开可看角色选择与场景，进入战斗需要 WebXR 设备。
+- 桌面想直接试玩：<https://xindade.github.io/WebXR_Begain/?devui>（带调试面板的预览模式，键鼠可打）
+- 桌面正式模式：只能预览角色选择，进入战斗需要 WebXR 设备。
 
 ![角色选择](docs/images/characters.png)
+
+![战斗画面](docs/images/gameplay.png)
 
 ## 玩法
 
